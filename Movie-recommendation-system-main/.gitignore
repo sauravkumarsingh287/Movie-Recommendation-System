@@ -1,0 +1,14 @@
+# Large pickle files
+*.pkl
+
+# Large CSV files
+*.csv
+
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
